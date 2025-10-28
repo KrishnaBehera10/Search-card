@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: #212121;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+}
+
+section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3vw;
+}
+
+.input {
+  width: 25vw;
+  padding: 0.8vw;
+  border: none;
+  outline: none;
+  border-radius: 10vh;
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+}
+input::placeholder {
+  text-transform: uppercase;
+}
+.main-card {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 180px));
+  gap: 5vw;
+  justify-content: center;
+  padding: 0 5vw;
+}
+.card {
+  position: relative;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 1vw;
+  cursor: pointer;
+}
+
+p {
+  text-shadow: 0 0 10px #00f, 0 0 20px #00f, 0 0 30px #00f;
+}
+span {
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
